@@ -1,6 +1,6 @@
 # Root Automated Setup
 
-Welcome to the GitHub page for the Root Automated Setup. If you wish to run it, simply head over to [https://ewendc.github.io/root-automated-setup/](https://ewendc.github.io/root-automated-setup/). If you wish to contribute to the project, please read on.
+Welcome to the GitHub page for the Root Automated Setup. If you wish to run it, simply head over to [https://ewendc.github.io/root-automated-setup/](https://Worsh0517.github.io/root-automated-setup/). If you wish to contribute to the project, please read on.
 
 ## Reporting an issue
 
