@@ -2,7 +2,7 @@
   "name": "root-automated-setup",
   "version": "1.0.1",
   "private": true,
-  "homepage": "https://ewendc.github.io/root-automated-setup/",
+  "homepage": "https://Worsh0517.github.io/root-automated-setup/",
   "engines": {
     "node": ">=22",
     "pnpm": ">=10"
@@ -12,6 +12,8 @@
     "lint": "eslint",
     "build": "vite build",
     "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist",
     "extract-clearings": "node scripts/extractClearings.mjs",
     "shrink-map": "node scripts/shrinkMap.mjs"
   },
@@ -46,6 +48,7 @@
     "eslint-plugin-perfectionist": "4.15.1",
     "eslint-plugin-react": "7.37.5",
     "eslint-plugin-react-hooks": "7.0.1",
+    "gh-pages": "^6.3.0",
     "million": "3.1.11",
     "prettier": "3.8.1",
     "prettier-plugin-jsdoc": "1.8.0",

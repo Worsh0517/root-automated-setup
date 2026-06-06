@@ -9,6 +9,7 @@ import SpanishFlag from './images/languages/es-ES.svg'
 import FrenchFlag from './images/languages/fr-FR.svg'
 import ItalianFlag from './images/languages/it-IT.svg'
 import PolishFlag from './images/languages/pl-PL.svg'
+import TraditionalChineseFlag from './images/languages/zh-TW.svg'
 
 export const languages = [
   { name: 'English', locale: 'en-US', image: EnglishFlag },
@@ -16,6 +17,7 @@ export const languages = [
   { name: 'Français', locale: 'fr-FR', image: FrenchFlag },
   { name: 'Italiano', locale: 'it-IT', image: ItalianFlag },
   { name: 'Polski', locale: 'pl-PL', image: PolishFlag },
+  { name: '繁體中文', locale: 'zh-TW', image: TraditionalChineseFlag },
 ]
 
 // Skip reinitialization on hot reload
